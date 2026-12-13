@@ -154,4 +154,4 @@
 
 **Java & Spring Software Engineer**
 
-`DevOps` | `Cloud` | `Generative AI` | `Software
+`DevOps` | `Cloud` | `Generative AI` |
