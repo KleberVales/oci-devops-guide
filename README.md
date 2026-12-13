@@ -160,5 +160,3 @@
 🎓 **MBA in Web Software Development**
 
 **CERTIFICATIONS**
-
-🏆 **OC
