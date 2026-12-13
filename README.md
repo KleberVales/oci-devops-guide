@@ -161,4 +161,4 @@
 
 **CERTIFICATIONS**
 
-🏆 **OCI 2025 – DevOps Professional | Generative AI
+🏆 **OCI 2025 – DevOps Professional | Generativ
